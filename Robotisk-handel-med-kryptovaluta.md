@@ -7,7 +7,7 @@ Så snart de første kryptovalutabørsene åpnet i verden, ble det skrevet robot
 En bot eller robot er et program som har en algoritme for en handelsstrategi. Så snart en lav pris for kryptoen av interesse for eieren vises på nettstedet, er en avtale inngått. Dette er hvordan enkle kryptoroboter fungerer. Deres funksjonalitet er enkel, og kostnadene er lave. Det finnes mer avanserte programvareløsninger som tar hensyn til markedsanalyse. En slik robothandler analyserer markedet i to uker og kjøper eiendeler når markedet faller til 15 %. Det kreves ekstern kontroll. Nedgangen kan trekke ut, og å kjøpe til den angitte prosentandelen av fallet er ikke tilrådelig. La oss ta et enkelt eksempel. De viktigste tokenene blir billigere med 30 %, men du husker hvor mange prosent boten kjøper dem. For å unngå slike situasjoner må du noen ganger gjøre litt tuning. De største kryptoplattformene er EXMO, Poloniex. Bitfinex og Bittrex forbyr ikke bruk av slike teknologier. Men en bestemt bot kan bli utestengt hvis den viser seg å utnytte sårbarheter, noe som skaper en trussel mot eierne av kryptolommebøker.
 
 
-## ## Hvordan velge den perfekte bytteroboten?
+## Hvordan velge den perfekte bytteroboten?
 
 _Det er to typer: Megling; Handel_
 
